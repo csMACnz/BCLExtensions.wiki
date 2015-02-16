@@ -1,3 +1,9 @@
+Extensions
+==========
+
+Listed here are both the supported extensions, as well as a wish-list of extensions to be added over time.
+
+
 Completed Extensions
 ====================
 
