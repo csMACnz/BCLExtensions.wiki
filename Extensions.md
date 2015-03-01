@@ -76,6 +76,7 @@ String Extensions
 * string ToNoBlankLines(this string value)
 * string JoinWith(this string value, string delimiter)
 * string JoinAsLines(this string value)
+* string Unquoted(this string value)
 * long NumberOfLines(this string s);
 * long NumberOfNonBlankLines(this string s);
 * bool IsNumeric(this string value, bool trimWhitespace = true)
