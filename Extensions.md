@@ -146,6 +146,8 @@ IList Extensions
 * IList&lt;T&gt; RemoveEachByIndexInReverse&lt;T&gt;(this IList&lt;T&gt; items, Func&lt;T, int, bool&gt; whereExpression)
 * IList&lt;T&gt; OrNullIfEmpty(this IList&lt;T&gt; items)
 * IList&lt;T&gt; OrEmptyIfNull(this IList&lt;T&gt; items)
+* ReadOnlyCollection&lt;T&gt; ToReadOnlyCollection&lt;T&gt;(this IList&lt;T&gt; items)
+* ReadOnlyCollection&lt;T&gt; SafeToReadOnlyCollection&lt;T&gt;(this IList&lt;T&gt; items)
 
 
 List Extensions
@@ -175,6 +177,8 @@ IEnumerable Extensions
 * Dictionary&lt;TKey, TItem&gt; SafeToDictionary&lt;TItem, TKey&gt;(this IEnumerable&lt;T&gt; items, Func&lt;TItem, TKey&gt; keySelector)
 * HashSet&lt;T&gt; SafeToHashSet&lt;T&gt;(this IEnumerable&lt;T&gt; items)
 * HashSet&lt;T&gt; SafeToHashSet&lt;T&gt;(this IEnumerable&lt;T&gt; items, IEqualityComparer&lt;T&gt; equalityComparer)
+* ReadOnlyCollection&lt;T&gt; ToReadOnlyCollection&lt;T&gt;(this IEnumerable&lt;T&gt; items)
+* ReadOnlyCollection&lt;T&gt; SafeToReadOnlyCollection&lt;T&gt;(this IEnumerable&lt;T&gt; items)
 
 
 Dictionary Extensions
