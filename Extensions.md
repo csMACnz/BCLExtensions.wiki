@@ -172,7 +172,13 @@ List Extensions
 
 IEnumerable Extensions
 ----------------------
-* void Foreach&lt;T&gt;(this IEnumerable items, Action<T> action)
+* void Foreach&lt;T&gt;(this IEnumerable items, Action&lt;T&gt; action)
+* IEnumerable&lt;T&gt; TakeWhile&lt;T&gt;(this IEnumerable&lt;T&gt; source, Func&lt;T, bool&gt; predicate)
+* IEnumerable&lt;T&gt; TakeWhile&lt;T&gt;(this IEnumerable&lt;T&gt; source, Func&lt;T, int, bool&gt; predicate)
+* IEnumerable&lt;T&gt; SkipUntil&lt;T&gt;(this IEnumerable&lt;T&gt; source, Func&lt;T, bool&gt; predicate)
+* IEnumerable&lt;T&gt; SkipUntil&lt;T&gt;(this IEnumerable&lt;T&gt; source, Func&lt;T, int, bool&gt; predicate)
+* IEnumerable&lt;T&gt; TakeUntil&lt;T&gt;(this IEnumerable&lt;T&gt; source, Func&lt;T, bool&gt; predicate)
+* IEnumerable&lt;T&gt; TakeUntil&lt;T&gt;(this IEnumerable&lt;T&gt; source, Func&lt;T, int, bool&gt; predicate)
 * IEnumerable&lt;T&gt; Pipe&lt;T&gt;(this IEnumerable items, Action<T> action)
 * List&lt;T&gt; ToListOf&lt;T&gt;(this IEnumerable items)
 * List&lt;T&gt; SafeToListOf&lt;T&gt;(this IEnumerable items)
