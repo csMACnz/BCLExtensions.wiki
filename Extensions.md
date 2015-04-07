@@ -119,6 +119,7 @@ DateTime Extensions
 
 (Mutable)Collection Extensions
 -------------------
+* IEnumerable&lt;T&gt; AsEnumerable(this ICollection&lt;T&gt; collection)
 * void AddRange&lt;T&gt;(this ICollection&lt;T&gt; collection, IEnumerable&lt;T&gt; itemsToAppend)
 * ICollection&lt;T&gt; RemoveEach&lt;T&gt;(this ICollection&lt;T&gt; collection)
 * ICollection&lt;T&gt; RemoveEach&lt;T&gt;(this ICollection&lt;T&gt; collection, Func&lt;T, bool&gt; whereExpression)
@@ -132,6 +133,7 @@ DateTime Extensions
 
 IList Extensions
 ----------------------
+* IEnumerable&lt;T&gt; AsEnumerable(this IList&lt;T&gt; collection)
 * IList&lt;T&gt; RemoveEach&lt;T&gt;(this IList&lt;T&gt; items)
 * IList&lt;T&gt; RemoveEach&lt;T&gt;(this IList&lt;T&gt; items, Func&lt;T, bool&gt; whereExpression)
 * IList&lt;T&gt; RemoveEach&lt;T&gt;(this IList&lt;T&gt; items, Func&lt;T, int, bool&gt; whereExpression)
@@ -170,6 +172,8 @@ List Extensions
 
 IEnumerable Extensions
 ----------------------
+* void Foreach&lt;T&gt;(this IEnumerable items, Action<T> action)
+* IEnumerable&lt;T&gt; Pipe&lt;T&gt;(this IEnumerable items, Action<T> action)
 * List&lt;T&gt; ToListOf&lt;T&gt;(this IEnumerable items)
 * List&lt;T&gt; SafeToListOf&lt;T&gt;(this IEnumerable items)
 * List&lt;T&gt; SafeToList&lt;T&gt;(this IEnumerable&lt;T&gt; items)
@@ -177,9 +181,11 @@ IEnumerable Extensions
 * Dictionary&lt;TKey, TItem&gt; SafeToDictionary&lt;TItem, TKey&gt;(this IEnumerable&lt;T&gt; items, Func&lt;TItem, TKey&gt; keySelector)
 * HashSet&lt;T&gt; SafeToHashSet&lt;T&gt;(this IEnumerable&lt;T&gt; items)
 * HashSet&lt;T&gt; SafeToHashSet&lt;T&gt;(this IEnumerable&lt;T&gt; items, IEqualityComparer&lt;T&gt; equalityComparer)
+* IEnumerable&lt;T&gt; Slice&lt;T&gt;(this IEnumerable&lt;T&gt; items, int start, int end)(like python's list[x:y] slice functionality)
 * ReadOnlyCollection&lt;T&gt; ToReadOnlyCollection&lt;T&gt;(this IEnumerable&lt;T&gt; items)
 * ReadOnlyCollection&lt;T&gt; SafeToReadOnlyCollection&lt;T&gt;(this IEnumerable&lt;T&gt; items)
-
+* ObservableCollection&lt;T&gt; ToObservableCollection&lt;T&gt;(this IEnumerable&lt;T&gt; items) (is ObservableCollection in the PCL scope?)
+* ObservableCollection&lt;T&gt; SafeToObservableCollection&lt;T&gt;(this IEnumerable&lt;T&gt; items) (is ObservableCollection in the PCL scope?)
 
 Dictionary Extensions
 ---------------------
@@ -193,7 +199,12 @@ Type Extensions
 ---------------
 * bool DerivesFrom&lt;Type&gt;(this object item) where T : class
 * bool IsNullable(this Type itemType)
+
+Assembly Extensions
+-------------------
 * IEnumerable&lt;Type&gt; SafeGetTypes(this Assembly assembly)
+* T GetAttribute&lt;Type&gt;(this Assembly assembly) where T: Attribute
+* T SafeGetAttribute&lt;Type&gt;(this Assembly assembly) where T: Attribute
 
 
 EnumExtensions
@@ -202,6 +213,7 @@ EnumExtensions
 * bool IsEnum&lt;T&gt;() where T : struct, IComparable, IConvertible, IFormattable
 * void EnsureIsEnum(this object enumerationValue)
 * bool IsEnum(this object enumerationValue)
+* string GetEnumDescription&lt;T&gt;(T value) where T : struct, IComparable, IConvertible, IFormattable
 
 
 IntExtensions
