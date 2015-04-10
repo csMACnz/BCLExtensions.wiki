@@ -180,7 +180,7 @@ IEnumerable Extensions
 * IEnumerable&lt;T&gt; TakeUntil&lt;T&gt;(this IEnumerable&lt;T&gt; source, Func&lt;T, bool&gt; predicate)
 * IEnumerable&lt;T&gt; TakeUntil&lt;T&gt;(this IEnumerable&lt;T&gt; source, Func&lt;T, int, bool&gt; predicate)
 * IEnumerable&lt;T&gt; Pipe&lt;T&gt;(this IEnumerable items, Action<T> action)
-* IEnumerable<T> FullOuterJoin<TLeft, TRight, TKey, TResult>(this IEnumerable<TLeft> left, IEnumerable<TRight>, Func<TLeft, TKey> leftKeySelector, Func<TRight, TKey> rightKeySelector, Func<TLeft, TRight> resultSelector)
+* IEnumerable&lt;T&gt; FullOuterJoin&lt;TLeft, TRight, TKey, TResult&gt;(this IEnumerable&lt;TLeft&gt; left, IEnumerable&lt;TRight&gt;, Func&lt;TLeft, TKey&gt; leftKeySelector, Func&lt;TRight, TKey&gt; rightKeySelector, Func&lt;TLeft, TRight&gt; resultSelector)
 * List&lt;T&gt; ToListOf&lt;T&gt;(this IEnumerable items)
 * List&lt;T&gt; SafeToListOf&lt;T&gt;(this IEnumerable items)
 * List&lt;T&gt; SafeToList&lt;T&gt;(this IEnumerable&lt;T&gt; items)
