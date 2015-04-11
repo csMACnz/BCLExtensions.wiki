@@ -67,6 +67,13 @@ Func Extensions
 * Action AsAction&lt;T&gt;(this Func&lt;T&gt; function)
 * Action AsActionUsing&lt;TOutput, TParameter&gt;(this Func&lt;TParameter, TOutput&gt; function, TParameter parameter)
 * Action AsActionUsing&lt;TOutput, TParameter1, TParameter2&gt;(this Func&lt;TParameter1, TParameter2, TOutput&gt; function, TParameter1 parameter1, TParameter2 parameter2)
+* Action AsActionUsing&lt;TOutput, TParameter1, TParameter2, TParameter3&gt;(this Func&lt;T1, T2, T3, TOutput&gt; action, T1 parameter1, T2 parameter2, T3 parameter3)
+
+Action Extensions
+----------------------
+* Action AsActionUsing&lt;T1&gt;(this Action&lt;T1&gt; action, T1 parameter1)
+* Action AsActionUsing&lt;T1, T2&gt;(this Action&lt;T1, T2&gt; action, T1 parameter1, T2 parameter2)
+* Action AsActionUsing&lt;T1, T2, T3&gt;(this Action&lt;T1, T2, T3&gt; action, T1 parameter1, T2 parameter2, T3 parameter3)
 
 Proposed Extensions
 ===================
@@ -269,7 +276,6 @@ Example: (5m).IsBetween((2m).Exclusive(), (5m).Inclusive())
 
 Func Extensions
 ----------------------
-* Action AsActionUsing&lt;T1, T2, T3, TResult&gt;(this Func&lt;T1, T2, T3, TResult&gt; action, T1 parameter1, T2 parameter2, T3 parameter3)
 * Action AsActionUsing&lt;T1, T2, T3, T4, TResult&gt;(this Func&lt;T1, T2, T3, T4, TResult&gt; action, T1 parameter1, T2 parameter2, T3 parameter3, T4 parameter4)
 * Action AsActionUsing&lt;T1, T2, T3, T4, T5, TResult&gt;(this Func&lt;T1, T2, T3, T4, T5, TResult&gt; action, T1 parameter1, T2 parameter2, T3 parameter3, T4 parameter4, T5 parameter5)
 * Action AsActionUsing&lt;T1, T2, T3, T4, T5, T6, TResult&gt;(this Func&lt;T1, T2, T3, T4, T5, T6, TResult&gt; action, T1 parameter1, T2 parameter2, T3 parameter3, T4 parameter4, T5 parameter5, T6 parameter6)
@@ -279,9 +285,6 @@ Func Extensions
 
 Action Extensions
 ----------------------
-* Action AsActionUsing&lt;T1&gt;(this Action&lt;T1&gt; action, T1 parameter1)
-* Action AsActionUsing&lt;T1, T2&gt;(this Action&lt;T1, T2&gt; action, T1 parameter1, T2 parameter2)
-* Action AsActionUsing&lt;T1, T2, T3&gt;(this Action&lt;T1, T2, T3&gt; action, T1 parameter1, T2 parameter2, T3 parameter3)
 * Action AsActionUsing&lt;T1, T2, T3, T4&gt;(this Action&lt;T1, T2, T3, T4&gt; action, T1 parameter1, T2 parameter2, T3 parameter3, T4 parameter4)
 * Action AsActionUsing&lt;T1, T2, T3, T4, T5&gt;(this Action&lt;T1, T2, T3, T4, T5&gt; action, T1 parameter1, T2 parameter2, T3 parameter3, T4 parameter4, T5 parameter5)
 * Action AsActionUsing&lt;T1, T2, T3, T4, T5, T6&gt;(this Action&lt;T1, T2, T3, T4, T5, T6&gt; action, T1 parameter1, T2 parameter2, T3 parameter3, T4 parameter4, T5 parameter5, T6 parameter6)
