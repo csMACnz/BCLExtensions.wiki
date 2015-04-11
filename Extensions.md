@@ -7,12 +7,26 @@ Listed here are both the supported extensions, as well as a wish-list of extensi
 Completed Extensions
 ====================
 
-Object Extensions
------------------
-* void EnsureIsNotNull(this object instance)
-* void EnsureIsNotNull(this object instance, string argumentName)
-* bool IsNotNull(this object instance)
-* bool IsNull(this object instance)
+Action Extensions
+----------------------
+* Action AsActionUsing&lt;T1&gt;(this Action&lt;T1&gt; action, T1 parameter1)
+* Action AsActionUsing&lt;T1, T2&gt;(this Action&lt;T1, T2&gt; action, T1 parameter1, T2 parameter2)
+* Action AsActionUsing&lt;T1, T2, T3&gt;(this Action&lt;T1, T2, T3&gt; action, T1 parameter1, T2 parameter2, T3 parameter3)
+
+
+Array Extensions
+----------------------
+* void Clear&lt;T&gt;(this T[] items)
+* T[] OrNullIfEmpty&lt;T&gt;(this T[] items)
+* T[] OrEmptyIfNull&lt;T&gt;(this T[] items) 
+
+
+Func Extensions
+----------------------
+* Action AsAction&lt;T&gt;(this Func&lt;T&gt; function)
+* Action AsActionUsing&lt;TOutput, TParameter&gt;(this Func&lt;TParameter, TOutput&gt; function, TParameter parameter)
+* Action AsActionUsing&lt;TOutput, TParameter1, TParameter2&gt;(this Func&lt;TParameter1, TParameter2, TOutput&gt; function, TParameter1 parameter1, TParameter2 parameter2)
+* Action AsActionUsing&lt;TOutput, TParameter1, TParameter2, TParameter3&gt;(this Func&lt;T1, T2, T3, TOutput&gt; action, T1 parameter1, T2 parameter2, T3 parameter3)
 
 
 Generic Extensions
@@ -26,6 +40,29 @@ IEnumerable Extensions
 * bool IsNullOrEmpty&lt;TItem&gt;(this IEnumerable&lt;TItem&gt; items)
 * IEnumerable&lt;TItem&gt; OrEmptyIfNull&lt;TItem&gt;(this IEnumerable&lt;TItem&gt; items)
 * IEnumerable&lt;TItem&gt; OrNullIfEmpty&lt;TItem&gt;(this IEnumerable&lt;TItem&gt; items)
+
+
+IntExtensions
+-------------
+* void EnsureOrder(int first, int second)
+* ExclusiveInteger Exclusive(this int value)
+* InclusiveInteger Inclusive(this int value)
+* bool IsBetween(this int value, ExclusiveInteger lowerLimit, ExclusiveInteger upperLimit)
+* bool IsBetween(this int value, InclusiveInteger lowerLimit, ExclusiveInteger upperLimit)
+* bool IsBetween(this int value, ExclusiveInteger lowerLimit, InclusiveInteger upperLimit)
+* bool IsBetween(this int value, InclusiveInteger lowerLimit, InclusiveInteger upperLimit)
+* bool IsBetween(this int value, int lowerLimit, int upperLimit)
+* bool IsBetweenExclusive(this int value, int lowerLimit, int upperLimit)
+
+Example : 5.IsBetween(2.Exclusive(), 5.Inclusive())
+
+
+Object Extensions
+-----------------
+* void EnsureIsNotNull(this object instance)
+* void EnsureIsNotNull(this object instance, string argumentName)
+* bool IsNotNull(this object instance)
+* bool IsNull(this object instance)
 
 
 String Extensions
@@ -54,26 +91,6 @@ Type Extensions
 ---------------
 * bool IsOfType&lt;T&gt;(this object item)
 
-
-Array Extensions
-----------------------
-* void Clear&lt;T&gt;(this T[] items)
-* T[] OrNullIfEmpty&lt;T&gt;(this T[] items)
-* T[] OrEmptyIfNull&lt;T&gt;(this T[] items) 
-
-
-Func Extensions
-----------------------
-* Action AsAction&lt;T&gt;(this Func&lt;T&gt; function)
-* Action AsActionUsing&lt;TOutput, TParameter&gt;(this Func&lt;TParameter, TOutput&gt; function, TParameter parameter)
-* Action AsActionUsing&lt;TOutput, TParameter1, TParameter2&gt;(this Func&lt;TParameter1, TParameter2, TOutput&gt; function, TParameter1 parameter1, TParameter2 parameter2)
-* Action AsActionUsing&lt;TOutput, TParameter1, TParameter2, TParameter3&gt;(this Func&lt;T1, T2, T3, TOutput&gt; action, T1 parameter1, T2 parameter2, T3 parameter3)
-
-Action Extensions
-----------------------
-* Action AsActionUsing&lt;T1&gt;(this Action&lt;T1&gt; action, T1 parameter1)
-* Action AsActionUsing&lt;T1, T2&gt;(this Action&lt;T1, T2&gt; action, T1 parameter1, T2 parameter2)
-* Action AsActionUsing&lt;T1, T2, T3&gt;(this Action&lt;T1, T2, T3&gt; action, T1 parameter1, T2 parameter2, T3 parameter3)
 
 Proposed Extensions
 ===================
@@ -230,20 +247,6 @@ EnumExtensions
 * void EnsureIsEnum(this object enumerationValue)
 * bool IsEnum(this object enumerationValue)
 * string GetEnumDescription&lt;T&gt;(T value) where T : struct, IComparable, IConvertible, IFormattable
-
-
-IntExtensions
--------------
-* bool IsBetween(this int value, int lowerLimit, int upperLimit)
-* bool IsBetweenExclusive(this int value, int lowerLimit, int upperLimit)
-* bool IsBetween(this int value, ExclusiveInteger lowerLimit, ExclusiveInteger upperLimit)
-* bool IsBetween(this int value, InclusiveInteger lowerLimit, ExclusiveInteger upperLimit)
-* bool IsBetween(this int value, ExclusiveInteger lowerLimit, InclusiveInteger upperLimit)
-* bool IsBetween(this int value, InclusiveInteger lowerLimit, InclusiveInteger upperLimit)
-* InclusiveInteger Inclusive(this int value)
-* ExclusiveInteger Exclusive(this int value)
-
-Example : 5.IsBetween(2.Exclusive(), 5.Inclusive())
 
 
 LongExtensions
