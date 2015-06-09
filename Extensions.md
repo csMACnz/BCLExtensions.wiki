@@ -138,6 +138,8 @@ YearSpan + Extensions
 ---------------------
 * YearSpan Years(this int value)
 * DateTime Ago(this YearSpan interval)
+* DateTime FromNow(this YearSpan interval)
+* DateTime Before(this YearSpan interval, DateTime origin)
 * DateTime Since(this YearSpan interval, DateTime origin)
 * (operators + - with DateTime) 
 
@@ -145,12 +147,16 @@ MonthSpan + Extensions
 ----------------------
 * MonthSpan Months(this int value)
 * DateTime Ago(this MonthSpan interval)
+* DateTime FromNow(this MonthSpan interval)
+* DateTime Before(this MonthSpan interval, DateTime origin)
 * DateTime Since(this MonthSpan interval, DateTime origin)
 * (operators + - with DateTime)
 
 DateTime Extensions
 -------------------
 * DateTime Ago(this TimeSpan interval)
+* DateTime FromNow(this TimeSpan interval)
+* DateTime Before(this TimeSpan interval, DateTime origin)
 * DateTime Since(this TimeSpan interval, DateTime origin)
 
 
