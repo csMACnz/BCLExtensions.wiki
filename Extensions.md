@@ -127,8 +127,6 @@ String Extensions
 
 Timespan Extensions
 -------------------
-* TimeSpan Years(this int value)
-* TimeSpan Months(this int value)
 * TimeSpan Weeks(this int value)
 * TimeSpan Days(this int value)
 * TimeSpan Hours(this int value)
@@ -136,6 +134,19 @@ Timespan Extensions
 * TimeSpan Seconds(this int value)
 * TimeSpan Milliseconds(this int value)
 
+YearSpan + Extensions
+---------------------
+* YearSpan Years(this int value)
+* DateTime Ago(this YearSpan interval)
+* DateTime Since(this YearSpan interval, DateTime origin)
+* (operators + - with DateTime) 
+
+MonthSpan + Extensions
+----------------------
+* MonthSpan Months(this int value)
+* DateTime Ago(this MonthSpan interval)
+* DateTime Since(this MonthSpan interval, DateTime origin)
+* (operators + - with DateTime)
 
 DateTime Extensions
 -------------------
