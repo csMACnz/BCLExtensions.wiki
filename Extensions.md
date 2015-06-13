@@ -18,7 +18,9 @@ Array Extensions
 ----------------------
 * void Clear&lt;T&gt;(this T[] items)
 * T[] OrNullIfEmpty&lt;T&gt;(this T[] items)
-* T[] OrEmptyIfNull&lt;T&gt;(this T[] items) 
+* T[] OrEmptyIfNull&lt;T&gt;(this T[] items)
+* string AsAString(this char[] chars)
+* string AsAString(this byte[] chars)
 
 
 Func Extensions
@@ -124,6 +126,10 @@ String Extensions
 * string SafePadLeft(this string input, int totalWidth, char paddingChar)
 * string SafePadRight(this string input, int totalWidth)
 * string SafePadRight(this string input, int totalWidth, char paddingChar)
+* byte[] SafeToByteArray(this string input)
+* char[] SafeToCharArray(this string input)
+* byte[] ToByteArray(this string input)
+* char[] ToCharArray(this string input)
 
 Timespan Extensions
 -------------------
