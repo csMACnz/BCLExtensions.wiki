@@ -107,6 +107,8 @@ String Extensions
 * long NumberOfLines(this string s);
 * long NumberOfNonBlankLines(this string s);
 * bool IsNumeric(this string value, bool trimWhitespace = true)
+* string Reverse(this string value)
+* string SafeReverse(this string value)
 * string SafeReplace(this string value, char oldChar, char newChar)
 * string SafeReplace(this string value, string old, string new)
 * string SafeToLower(this string value)
