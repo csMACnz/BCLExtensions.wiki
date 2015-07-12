@@ -97,6 +97,11 @@ Type Extensions
 Proposed Extensions
 ===================
 
+Generic Extensions
+-----------------
+* T When&lt;T&gt;(this T item, Func<bool> predicate, Func<T,T> function)
+
+
 String Extensions
 -----------------
 * string[] ToLines(this string value)
