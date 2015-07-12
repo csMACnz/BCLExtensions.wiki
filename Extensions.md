@@ -100,6 +100,7 @@ Proposed Extensions
 Generic Extensions
 -----------------
 * T When&lt;T&gt;(this T item, Func&lt;bool&gt; predicate, Func&lt;T,T&gt; function)
+* TResult Map&lt;TSource, TResult&gt;(this T item, Func&lt;TSource, TResult&gt; function)
 * T Tee&lt;T&gt;(this T item, Action&lt;T&gt; action) //https://en.wikipedia.org/wiki/Tee_(command) alternate name Pipe?
 
 
