@@ -100,6 +100,7 @@ Proposed Extensions
 Generic Extensions
 -----------------
 * T When&lt;T&gt;(this T item, Func<bool> predicate, Func<T,T> function)
+* T Tee&lt;T&gt;(this T item, Action&lt;T&gt; action) //https://en.wikipedia.org/wiki/Tee_(command) alternate name Pipe?
 
 
 String Extensions
