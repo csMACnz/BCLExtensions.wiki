@@ -131,6 +131,8 @@ String Extensions
 * bool SafeStartsWith(this string input, string value)
 * bool SafeStartsWith(this string input, string value, StringComparison comparisonType)
 * bool SafeStartsWith(this string input, string value, CultureInfo culture)
+* string SafeSubstring(int startIndex)
+* string SafeSubstring(int startIndex, int length)
 * string SafePadLeft(this string input, int totalWidth)
 * string SafePadLeft(this string input, int totalWidth, char paddingChar)
 * string SafePadRight(this string input, int totalWidth)
