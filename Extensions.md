@@ -339,4 +339,5 @@ Example: ExpressionExtensions.GetMemberName(() =&gt; MyProperty)
 
 Other
 -----
-* Build implementation of ContractAnnotation
+* ~~Build implementation of ContractAnnotation~~
+* Build *.ExternalAnnotations.xml for ReSharper support
