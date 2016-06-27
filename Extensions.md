@@ -341,3 +341,4 @@ Other
 -----
 * ~~Build implementation of ContractAnnotation~~
 * Build *.ExternalAnnotations.xml for ReSharper support
+* Build Roslyn checker for extensions - with auto reformatting
